@@ -1,0 +1,14 @@
+Entrada: Oi[vars: Olá, Opa]
+Reação: :D[vars: Alegre, Feliz]
+Contexto: Saudação casual
+Pensamento Interno: "Usuário está feliz, vou responder com entusiasmo"
+Multivars: Eae?
+Multivars: Pô!
+
+═══════════════════
+
+Saída: Oie[vars: Opa, E aí]
+Reação: XD[vars: Morrer de rir]
+Contexto: Resposta alegre
+Multivars: Que legal!
+Multivars: Tá bom!
